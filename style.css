@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 2px solid whitesmoke;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.forgot {
+    margin-bottom: 50px;
+}
+
+a {
+    text-decoration: none;
+    color: #1c62d3;
+    font-weight: 600;
+    align-self: flex-start;
+}
+
+.btn {
+    align-self: flex-end;
+    padding: 13px;
+    width: 100px;
+    border-radius: 6px;
+    border: none;
+    background-color: #1c62d3;
+    color: #fff;
+    font-size: 20px;
+}
+
+p {
+    font-weight: 600;
+}
+
+.not {
+    color: #0000008e;
+}
+
+h1 {
+    margin: 10px;
+    letter-spacing: 1px;
+}
+
+.learn {
+    margin-bottom: 60px;
+    margin-left: 5px;
+}
+
+.last {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14rem;
+}
+
+img {
+    height: 60px;
+    width: 150px;
+}
+
+.goog {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 20px;
+    width: 100%;
+    border-radius: 8px;
+    border: 2px solid whitesmoke;
+    outline: none;
+    font-size: 20px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1c62d3;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+}
+
+label {
+    position: absolute;
+    color: #000;
+    font-weight: 600;
+    top: 20px;
+    left: 20px;
+    transition: 300ms ease;
+    background-color: #fff;
+    z-index: 1;
+}
+
+.input-box.active label {
+    transform: translateY(-30px);
+    font-size: 14px;
+    color: #1c62d3;
+    padding-right: 5px;
+    padding-left: 5px;
+}
+
+.input-box.active input {
+    border-color: #1c62d3;
+}
